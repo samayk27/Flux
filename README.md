@@ -45,7 +45,7 @@ Benchmarked against tiktoken and HuggingFace tokenizers on a 10MB text corpus.
 ### As a CLI tool
 
 ```bash
-git clone https://github.com/yourusername/flux.git
+git clone https://github.com/samayk27/flux.git
 cd flux
 cargo build --release
 ```
@@ -56,7 +56,7 @@ Add to your `Cargo.toml`:
 
 ```toml
 [dependencies]
-flux = { git = "https://github.com/yourusername/flux" }
+flux = { git = "https://github.com/samayk27/flux" }
 ```
 
 ## Usage
